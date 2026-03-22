@@ -1,4 +1,28 @@
 extends layouts/layout
+block title
+    | Small Giants | Le Proteine Del Domani
 
 block contenido
-    p hola
+    include includes/hero
+    // section Reviews
+    .container-fluid.bg-orange.d-flex-justify-content-center.align-items-center.py-3.ps-2
+        p.text-crema.h-100.m-0.text-center
+            each i in [1, 2, 3, 4]
+                i.bi.bi-star-fill.align
+            i.bi.bi-star-half.align
+            | &nbsp; 4.7/5 +1'000 Recensioni verificate 'BUONISSIMI'
+    // End of section Reviews
+    // Section cards
+    .container.my-4
+        .row.justify-content-center.row-gap-3
+            each i in [1, 2, 3, 4]
+                .col-12.col-md-6.col-lg-3.d-flex.flex-column.gap-3
+                    .card.py-2
+                        .d-flex.justify-content-center.py-4
+                            each i in [1,2,3,4,5]
+                                i.bi.bi-star-fill.text-orange 
+                        .card-body.d-flex.flex-column.justify-content-between.align-items-center
+                            h5.card-title Snack ottimizaato
+                            p.card-text Il cibo a base di insetti sara parte del nostro futuro nutiritovo e ambientale. Mi picae sostere questo progetto. 
+                            a.btn.btn-orange.text-white.rounded-4(href="#") Acquista ora
+    // End of section cards

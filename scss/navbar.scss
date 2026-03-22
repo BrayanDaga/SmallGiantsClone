@@ -1,0 +1,42 @@
+.navbar-brand {
+    margin-right: 0;
+    width: 120px;
+    height: auto;
+}
+
+.ita {
+    width: 25px;
+    height: auto;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.navbar {
+    .nav-link {
+
+        &:hover,
+        &.show {
+            background-color: $crema !important;
+            text-decoration: underline !important;
+            text-underline-offset: 8px;
+            transition: background-color 0.3s ease;
+        }
+    }
+
+    .dropdown-menu {
+        .dropdown-item {
+            &:hover {
+                background-color: $crema !important;
+                text-decoration: underline !important;
+                text-underline-offset: 4px;
+                color: inherit;
+            }
+
+            &:active,
+            &:focus {
+                background-color: $crema;
+                color: inherit;
+            }
+        }
+    }
+}

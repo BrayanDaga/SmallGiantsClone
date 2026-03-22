@@ -4,15 +4,17 @@
     "pug": "^3.0.4"
   },
   "scripts": {
-    "clean": "rm -rf public && mkdir public",
+    "clean": "rm -rf public && mkdir -p public/css public/js public/assets",
     "copy:js": "copyfiles -f node_modules/bootstrap/dist/js/bootstrap.bundle.min.js public/js",
     "copy:assets": "copyfiles -u 1 assets/**/* public/assets",
     "watch:sass": "sass --watch scss/custom.scss:public/css/main.css",
     "watch:pug": "pug -w views/*.pug -o public -P",
     "watch:server": "nodemon app.js",
-    "dev": "npm run copy:js &&  npm run copy:assets && concurrently \"npm run watch:sass\" \"npm run watch:pug\" \"npm run watch:server\""
+    "watch:browser": "browser-sync start --proxy 'localhost:3000' --files 'public/**/*, views/**/*.pug'",
+    "dev": "npm run copy:js && npm run copy:assets && concurrently \"npm run watch:sass\" \"npm run watch:pug\" \"npm run watch:server\" \"npm run watch:browser\""
   },
   "devDependencies": {
+    "browser-sync": "^3.0.3",
     "concurrently": "^9.2.1",
     "copyfiles": "^2.4.1",
     "express": "^5.2.1",

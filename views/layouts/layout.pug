@@ -3,7 +3,9 @@ html(lang="es")
   head
     meta(charset="UTF-8")
     meta(name="viewport" content="width=device-width, initial-scale=1.0")
-    title= titulo
+    title
+      block title
+        | Small Giants | Default Title
     //- Aquí cargamos el CSS que genera Sass
     link(rel="stylesheet", href="css/main.css")
     link(

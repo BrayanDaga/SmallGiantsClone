@@ -1,8 +1,8 @@
 //- 2. El Mixin que construye cada Dropdown
 mixin NavDropdown(title, items)
     li.nav-item.dropdown
-        a.nav-link.dropdown-toggle.fw-bold(href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false")
+        a.nav-link.dropdown-toggle.fw-bold.text-dark(href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false")
             = title
         ul.dropdown-menu.border-0.bg-crema
             each item in items
-                li: a.dropdown-item(href="product.html")= item
+                li: a.dropdown-item.fw-bold(href="product.html")= item

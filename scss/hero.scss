@@ -1,0 +1,83 @@
+@keyframes vertical-carousel {
+    0% {
+        transform: translateY(100%);
+        opacity: 0;
+    }
+
+    5% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+
+    33% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+
+    38% {
+        transform: translateY(100%);
+        opacity: 0;
+    }
+
+    100% {
+        transform: translateY(100%);
+        opacity: 0;
+    }
+}
+
+.hero {
+    min-height: 75vh;
+}
+
+.img-content {
+    width: 100%;
+    max-width: 400px;
+    height: 400px;
+    position: relative;
+    overflow: hidden;
+
+    .visual-1 {
+        background-image: url('../assets/visual-1.webp');
+        animation-delay: 0;
+    }
+
+    .visual-2 {
+        background-image: url('../assets/visual-2.webp');
+        animation-delay: 3s;
+    }
+
+    .visual-3 {
+        background-image: url('../assets/visual-3.webp');
+        animation-delay: 6s;
+    }
+}
+
+.visual-1 {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    transform: translateY(100%);
+    background-size: contain;
+    background-position: center;
+    animation: vertical-carousel 9s infinite ease-in-out;
+}
+
+.visual-2 {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    transform: translateY(100%);
+    background-size: cover;
+    background-position: center;
+    animation: vertical-carousel 9s infinite ease-in-out;
+}
+
+.visual-3 {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    transform: translateY(100%);
+    background-size: cover;
+    background-position: center;
+    animation: vertical-carousel 9s infinite ease-in-out;
+}
