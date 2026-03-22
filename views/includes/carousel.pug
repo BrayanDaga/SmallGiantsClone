@@ -1,0 +1,17 @@
+#carouselProduct.carousel.slide(data-bs-ride="carousel")
+    .carousel-inner.overflow-hidden.rounded-4
+        .carousel-item.active
+            img.d-block.w-100(src="/assets/card-cozze-foto.webp" alt="Slide 1")
+        .carousel-item
+            img.d-block.w-100(src="/assets/card-cozze-info.webp" alt="Slide 2")
+        .carousel-item
+            img.d-block.w-100(src="/assets/card-gallery-cozze.webp" alt="Slide 3")
+
+    button.carousel-control-prev(type="button" data-bs-target="#carouselProduct" data-bs-slide="prev")
+        span.rounded-circle.bg-white.p-2.opacity-100
+            i.bi.bi-arrow-left.text-dark.fs-3.fw-bold.rounded-circle
+        span.visually-hidden Previous
+    button.carousel-control-next(type="button" data-bs-target="#carouselProduct" data-bs-slide="next")
+        span.rounded-circle.bg-white.p-2.opacity-100
+            i.bi.bi-arrow-right.text-dark.fs-3.fw-bold.rounded-circle
+        span.visually-hidden Next

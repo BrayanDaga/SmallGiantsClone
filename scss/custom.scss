@@ -1,0 +1,78 @@
+// 1. REQUERIDO: Funciones primero (según la doc de BS)
+@import "../node_modules/bootstrap/scss/functions";
+
+// 2. TUS VARIABLES: Aquí defines tus colores
+$pink: #ff00ea;
+$senape: #ffc107;
+$crema: #fff0db;
+$orange: #ff6b35;
+$blusky: #8ecae6;
+
+// 3. REQUERIDO: Variables de Bootstrap
+@import "../node_modules/bootstrap/scss/variables";
+@import "../node_modules/bootstrap/scss/variables-dark";
+
+// 4. TU PERSONALIZACIÓN: Aquí "inyectamos" tus colores al tema
+
+$custom-colors: ("pink": $pink,
+  "senape": $senape,
+  "crema": $crema,
+  "orange": $orange,
+  "blusky": $blusky);
+
+// Fusionamos tus colores con los de Bootstrap
+$theme-colors: map-merge($theme-colors, $custom-colors);
+
+// 5. REQUERIDO: El resto de los mapas y mixins
+@import "../node_modules/bootstrap/scss/maps";
+@import "../node_modules/bootstrap/scss/mixins";
+@import "../node_modules/bootstrap/scss/root";
+
+// 6. OPCIONAL: Si quieres usar utilidades (como text-pink, bg-orange)
+@import "../node_modules/bootstrap/scss/utilities";
+
+// 7. FINALMENTE: Todo Bootstrap (o solo lo que necesites)
+@import "../node_modules/bootstrap/scss/bootstrap";
+
+
+body,
+* {
+  background-color: $crema;
+}
+
+.navbar-brand {
+  margin-right: 0;
+  height: auto;
+  width: 120px;
+}
+
+
+.ita {
+  width: 25px;
+  height: auto;
+  display: inline-block; // Recomendado para que respete bien los márgenes
+  vertical-align: middle; // Para que se alinee perfecto con el texto o iconos
+}
+
+.navbar {
+  // Estilo para los links principales de la barra
+  .nav-link {
+    &:hover {
+      background-color: $crema !important;
+      text-decoration: underline !important;
+      transition: background-color 0.3s ease;
+    }
+  }
+
+  // Estilo para los elementos DENTRO del menú desplegable
+  .dropdown-menu {
+    // IMPORTANTE: Aplicamos el hover al item, no al menu completo
+    .dropdown-item {
+      &:hover {
+        background-color: $crema !important; // Fondo crema solo al item
+        text-decoration: underline !important; // Subrayado solo al item
+        color: inherit; // Mantiene el color del texto original
+      }
+    }
+  }
+}

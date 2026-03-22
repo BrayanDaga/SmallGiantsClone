@@ -1,0 +1,29 @@
+//- 1. El Objeto con toda tu estructura
+- 
+    const menuData = {
+    "INSETTI": ["INSETTI INTERI", "CRAKER BITES", "TARALLI", "BARETTE", "PASTA", "FARINE", "LOLLIPOS", "SCOPRI TUTTI", "perchè gli insetti?"],
+    "LIEVITO": ["PUFFS", "PROTEIN BITES", "TARALLI", "GRATTUGIATO", "SCOPRI TUTTI", "perchè gli livieto?"],
+    "COZZE": ["COZZE IN SALSA", "perchè gli livieto?", "perchè le cozze?"],
+    "BAG": ["DISCOVERY BAG", "BAG PUPETTI"],
+    "SU DI NOI": ["CHI SIAMO", "MANIFESTO", "FAQ"]
+    }
+include ../components/navDropdown.pug
+nav.navbar.navbar-expand-lg.bg-crema.navbar-light.shadow.p-4
+    .container-fluid
+        button.navbar-toggler(type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation")
+            span.navbar-toggler-icon
+        a.navbar-brand(href="#")
+            img(src="assets/logo.svg", alt="logo").navbar-brand
+        
+        #navbarSupportedContent.collapse.navbar-collapse
+            ul.navbar-nav.mx-auto.mb-2.mb-lg-0
+                each subitems, category in menuData
+                    +NavDropdown(category, subitems)
+
+            .d-flex.justify-content-start.justify-content-lg-center.align-items-center.gap-4.my-auto
+                a(href="#")
+                    img(src="/assets/it.svg", alt="it").ita
+                a(href="#").fs-4.text-dark
+                    i.bi.bi-person 
+                a(href="#").fs-4.text-dark
+                    i.bi.bi-house-door
