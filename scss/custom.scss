@@ -49,3 +49,10 @@ body{
   display: grid;
   place-content: center;
 }
+
+.grillo{
+  background-image: url('/assets/grillo_homepage.png');
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: right;
+}

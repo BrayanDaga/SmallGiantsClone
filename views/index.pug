@@ -12,6 +12,90 @@ block contenido
             i.bi.bi-star-half.align
             | &nbsp; 4.7/5 +1'000 Recensioni verificate 'BUONISSIMI'
     // End of section Reviews
+
+    // section promozioni
+    .container.my-4
+        span.bg-primary.fs-5.text-crema L'EDIZIONE LIMITATA
+        .row.border.border-5.border-orange.rounded
+            .col-12.col-md-6
+                img(src="/assets/banner_discovery_marzo.webp" alt="" srcset="").img-fluid.w-75
+            .col-12.col-md-6.d-flex.flex-column.align-items-center.justify-content-around.py-2
+                p La bag degli esploratori 
+                h2.display-3.fw-bold.text-orange.text-center DISCOVERY BAG 
+                p Perfetto per chi non voule perdersi neanche un assaggio 🤠
+                a(href="").btn.btn-orange.text-white.rounded-5.py-2.px-4 Acquista ora
+    // End of section promozioni
+
+    // Secction benefici
+    .container.my-4
+        h2.text-orange.fw-bold.text-center.fs-1 MEGA GUSTO, MINI IMPATTO
+
+        .row 
+            .col-6.col-lg-3
+                .d-flex.flex-column.align-items-center.justify-content-center.gap-2
+                    img(src="/assets/icona_homepage_futuro.svg" alt="Sostenibilità" ).img-fluid
+                    h5.fw-bold.text-dark.text-center IL FUTURO È SERVITO
+                    p.text-center Esplora il meglio del cibo del domani
+            .col-6.col-lg-3
+                .d-flex.flex-column.align-items-center.justify-content-center.gap-2
+                    img(src="/assets/icona_homepage_bicipiti.svg" alt="Sostenibilità" ).img-fluid
+                    h5.fw-bold.text-dark.text-center PER FARTI 2 BICIPITI COSÍ
+                    p.text-center Solo cose buone ad alto contenuto di proteine: complete e biodisponibili
+            .col-6.col-lg-3
+                .d-flex.flex-column.align-items-center.justify-content-center.gap-2
+                    img(src="/assets/icona_homepage_metabolismo.svg" alt="Sostenibilità" ).img-fluid
+                    h5.fw-bold.text-dark.text-center METTI IN MOTO IL METABOLISMO
+                    p.text-center Grazie alle vitamine del gruppo B e tanti micronutrienti
+            .col-6.col-lg-3
+                .d-flex.flex-column.align-items-center.justify-content-center.gap-2
+                    img(src="/assets/icona_homepage_sostenibilita.svg" alt="Sostenibilità" ).img-fluid
+                    h5.fw-bold.text-dark.text-center NON SOLO PER TE
+                    p.text-center Giganti del gusto con un impatto ambientale piccolo così!
+
+
+    // end of section benefici
+
+
+    //Section linee
+    .container.my-4
+        h2.text-orange.fw-bold.text-center.fs-1 LE NOSTRE LINEE
+        .row.gap-2.justify-content-center
+            .d-none.d-lg-block.col-md-7.bg-senape.rounded.grillo.p-4
+                .col-6.text-danger.fw-bold
+                    h5.fs-2.fw-bolder LINEA INSETTI
+                    p la proteina più rivoluzionaria
+                    p.bg-crema.py-3.px-2.w-75.text-center.rounded-4  Proteine Complete e Super Sazianti
+                    p.px-2.w-75.text-center.rounded-4 +
+                    p.bg-crema.py-3.px-2.w-75.text-center.rounded-4  Un carico di Vitamina B12
+                    a.btn.btn-danger.rounded-4.text-white.px-4.py-2(href="") SCOPRI LA LINEA
+
+                .col-6 
+
+
+            .col-12.col-md-4.bg-senape.rounded.p-4
+                
+                #carouselProduct.carousel.slide(data-bs-ride="carousel")
+                    .carousel-inner.overflow-hidden.rounded-4
+                        .carousel-item.active
+                            img.d-block.w-100(src="/assets/cardprodottolollipop.jpg" alt="Slide 1")
+                            .carousel-caption.d-none.d-md-block
+                            h5.text-dark.fw-bold LOLLIPOP PROTEICO
+                            p.text-dark Un'esplosione di dddd e proteine in un solo morso!
+                        .carousel-item.active
+                            img.d-block.w-100(src="/assets/cardprodottolollipop.jpg" alt="Slide 1")
+                            .carousel-caption.d-none.d-md-block
+                            h5.text-dark.fw-bold LOLLIPOP PROTEICO
+                            p.text-dark Un'esplosione di dddd e proteine in un solo morso!
+
+                    button.carousel-control-prev(type="button" data-bs-target="#carouselProduct" data-bs-slide="prev")
+                        span.rounded-circle.bg-white.p-2.opacity-100
+                            i.bi.bi-arrow-left.text-dark.fs-3.fw-bold.rounded-circle
+                        span.visually-hidden Previous
+                    button.carousel-control-next(type="button" data-bs-target="#carouselProduct" data-bs-slide="next")
+                        span.rounded-circle.bg-white.p-2.opacity-100
+                            i.bi.bi-arrow-right.text-dark.fs-3.fw-bold.rounded-circle
+                        span.visually-hidden Next
+
     // Section cards
     .container.my-4
         .row.justify-content-center.row-gap-3

@@ -16,7 +16,7 @@ nav.navbar.navbar-expand-lg.bg-crema.navbar-light.shadow.py-2.px-5
         a.navbar-brand(href="index.html")
             img(src="/assets/logo.svg", alt="logo").navbar-brand        
         #navbarSupportedContent.collapse.navbar-collapse
-            ul.navbar-nav.mx-auto.mb-2.mb-lg-0
+            ul.navbar-nav.mx-auto.mb-2.mb-lg-0.gap-3
                 each subitems, category in menuData
                     +NavDropdown(category, subitems)
 

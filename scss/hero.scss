@@ -52,27 +52,7 @@
     }
 }
 
-.visual-1 {
-    position: absolute;
-    width: 100%;
-    height: 100%;
-    transform: translateY(100%);
-    background-size: contain;
-    background-position: center;
-    animation: vertical-carousel 9s infinite ease-in-out;
-}
-
-.visual-2 {
-    position: absolute;
-    width: 100%;
-    height: 100%;
-    transform: translateY(100%);
-    background-size: cover;
-    background-position: center;
-    animation: vertical-carousel 9s infinite ease-in-out;
-}
-
-.visual-3 {
+.visual-1, .visual-2, .visual-3 {
     position: absolute;
     width: 100%;
     height: 100%;
