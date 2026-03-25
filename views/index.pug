@@ -77,23 +77,21 @@ block contenido
                 #carouselProduct.carousel.slide(data-bs-ride="carousel")
                     .carousel-inner.overflow-hidden.rounded-4
                         .carousel-item.active
-                            img.d-block.w-100(src="/assets/cardprodottolollipop.jpg" alt="Slide 1")
+                            img.d-block.w-50.mx-auto(src="/assets/cardprodottolollipop.jpg" alt="Slide 1")
                             .carousel-caption.d-none.d-md-block
                             h5.text-dark.fw-bold LOLLIPOP PROTEICO
                             p.text-dark Un'esplosione di dddd e proteine in un solo morso!
-                        .carousel-item.active
-                            img.d-block.w-100(src="/assets/cardprodottolollipop.jpg" alt="Slide 1")
+                        .carousel-item
+                            img.d-block.w-50.mx-auto(src="/assets/cardprodottolollipop.jpg" alt="Slide 1")
                             .carousel-caption.d-none.d-md-block
                             h5.text-dark.fw-bold LOLLIPOP PROTEICO
                             p.text-dark Un'esplosione di dddd e proteine in un solo morso!
 
                     button.carousel-control-prev(type="button" data-bs-target="#carouselProduct" data-bs-slide="prev")
-                        span.rounded-circle.bg-white.p-2.opacity-100
-                            i.bi.bi-arrow-left.text-dark.fs-3.fw-bold.rounded-circle
+                        span.carousel-control-prev-icon.bg-danger.text-white.rounded-circle(aria-hidden="true")
                         span.visually-hidden Previous
                     button.carousel-control-next(type="button" data-bs-target="#carouselProduct" data-bs-slide="next")
-                        span.rounded-circle.bg-white.p-2.opacity-100
-                            i.bi.bi-arrow-right.text-dark.fs-3.fw-bold.rounded-circle
+                        span.carousel-control-next-icon.bg-danger.text-white.rounded-circle(aria-hidden="true")
                         span.visually-hidden Next
 
     // Section cards

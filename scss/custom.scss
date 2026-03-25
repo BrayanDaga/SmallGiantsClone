@@ -7,6 +7,8 @@ $senape: #f9bd0b;
 $crema: #fff0db;
 $orange: #f2480c;
 $blusky: #a4d7ea;
+$blumarino: #315bd0;
+$morado: #5433eb;
 
 // 3. REQUERIDO: Variables de Bootstrap
 @import "../node_modules/bootstrap/scss/variables";
@@ -18,7 +20,9 @@ $custom-colors: ("pink": $pink,
   "senape": $senape,
   "crema": $crema,
   "orange": $orange,
-  "blusky": $blusky);
+  "blusky": $blusky,
+  "blumarino": $blumarino,
+  "morado": $morado);
 
 // Fusionamos tus colores con los de Bootstrap
 $theme-colors: map-merge($theme-colors, $custom-colors);
